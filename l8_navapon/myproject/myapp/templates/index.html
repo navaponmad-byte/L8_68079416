@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+
+{% block title %}
+หน้าแรก
+{% endblock %}
+
+{% block content %}
+
+<style>
+
+.hero{
+    height:200px;
+    background-image:url("https://picsum.photos/1200/300");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.section{
+    border:1px solid #ccc;
+    margin:20px;
+    padding:15px;
+    background:white;
+}
+
+.row{
+    display:flex;
+    gap:20px;
+}
+
+.row img{
+    width:200px;
+    border-radius:10px;
+}
+
+.map{
+    margin:20px;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+</style>
+
+
+<div class="hero">
+ยินดีต้อนรับสู่เว็บไซต์ของรายวิชา ICT12367
+</div>
+
+
+<div class="section">
+
+<h3 style="color:purple;">
+ยินดีต้อนรับสู่รายวิชา ICT12367  
+การใช้กรอบงานสำหรับการพัฒนาเว็บแอปพลิเคชันเพื่อความมั่นคงปลอดภัย
+</h3>
+
+</div>
+
+
+<div class="section">
+
+<h3>สินค้า</h3>
+
+<div class="row">
+
+<img src="https://picsum.photos/300/200">
+
+<p>
+Lorem ipsum, ipsum dolor sit amet consectetur adipisicing elit.
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h3>บริการ</h3>
+
+<div class="row">
+
+<img src="https://picsum.photos/300/200">
+
+<p>
+Lorem ipsum, ipsum dolor sit amet consectetur adipisicing elit.
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h3>เกี่ยวกับเรา</h3>
+
+<div class="row">
+
+<img src="https://picsum.photos/300/200">
+
+<p>
+Lorem ipsum, ipsum dolor sit amet consectetur adipisicing elit.
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="section map">
+
+<h3>แสดงแผนที่ใน Google Map</h3>
+
+<iframe
+width="100%"
+height="400"
+style="border:0"
+loading="lazy"
+allowfullscreen
+src="https://www.google.com/maps?q=Bangkok&output=embed">
+</iframe>
+
+</div>
+
+
+
+
+{% endblock %}

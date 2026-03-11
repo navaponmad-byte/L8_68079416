@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+{% block title %}
+{% endblock %}
+</title>
+
+<style>
+
+{
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    margin:0;
+    background:#e5e5e5;
+}
+
+/* เมนู */
+.navbar{
+background:#3b3f46;
+color:white;
+display:flex;
+justify-content:space-between;
+padding:12px 20px;
+}
+
+.navbar ul{
+list-style:none;
+display:flex;
+gap:20px;
+margin:0;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+}
+
+/* footer */
+footer{
+background:#3b3f46;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- เมนู -->
+<div class="navbar">
+
+<div>ICT12367 SPU</div>
+
+<ul>
+<li><a href="/">หน้าแรก</a></li>
+<li><a href="/form/">ลงทะเบียน</a></li>
+<li><a href="/about/">เกี่ยวกับเรา</a></li>
+</ul>
+
+</div>
+
+{% block content %}
+{% endblock %}
+
+<footer>
+© 2024 ICT12367 SPU | Information Technology / navapon madmai
+</footer>
+
+</body>
+</html>

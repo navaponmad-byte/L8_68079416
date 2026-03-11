@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+
+{% block title %}
+ลงทะเบียน
+{% endblock %}
+
+{% block content %}
+
+<style>
+
+.hero{
+height:250px;
+background:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:22px;
+font-weight:bold;
+}
+
+/* ฟอร์ม */
+.form-section{
+display:flex;
+justify-content:center;
+margin:40px;
+}
+
+.form-box{
+background:white;
+width:400px;
+padding:20px;
+border-radius:6px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-box h2{
+background:#2f7ae5;
+color:white;
+text-align:center;
+padding:10px;
+margin:-20px -20px 20px -20px;
+}
+
+.form-box label{
+display:block;
+margin-top:10px;
+}
+
+.form-box input{
+width:100%;
+padding:8px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+.btn-group{
+margin-top:15px;
+}
+
+.btn-save{
+background:#28a745;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:4px;
+}
+
+.btn-cancel{
+background:#dc3545;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:4px;
+}
+
+</style>
+
+
+<div class="hero">
+ยินดีต้อนรับสู่เว็บไซต์ของรายวิชา ICT12367
+</div>
+
+
+<div class="form-section">
+
+<div class="form-box">
+
+<h2>แบบฟอร์มบันทึกข้อมูลบุคลากร</h2>
+
+<form>
+
+<label>ชื่อประจำพรรค</label>
+<input type="text" placeholder="กรุณากรอกชื่อ-นามสกุล">
+
+<label>อายุ</label>
+<input type="number" placeholder="กรุณากรอกอายุเป็นตัวเลข">
+
+<div class="btn-group">
+<button type="submit" class="btn-save">ลงทะเบียน</button>
+<button type="reset" class="btn-cancel">ล้างข้อมูล</button>
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+{% endblock %}
